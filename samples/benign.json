@@ -1,0 +1,9 @@
+{
+  "incident": {
+    "id": "INC-1042",
+    "host": "web-01",
+    "service": "storefront",
+    "severity": "warning",
+    "summary": "Disk pressure and elevated p99 latency on web-01 over the last 10 minutes."
+  }
+}
